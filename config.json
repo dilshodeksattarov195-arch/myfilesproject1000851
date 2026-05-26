@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderutringify",
+        "uuid": 4897505,
+        "checksum": "wq5q6q"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
